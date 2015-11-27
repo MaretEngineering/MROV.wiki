@@ -1,3 +1,3 @@
-# Welcome to the MROV wiki!
+### Welcome to the MROV wiki!
 
 [[Meeting Notes]]
