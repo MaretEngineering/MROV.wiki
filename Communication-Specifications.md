@@ -5,7 +5,7 @@
 * Z - Servos (camera/claw?)
 
 ## 2015-2016
-`!XXX/XXX/XXX/XXX/YYY/A/ZZZ/ZZZ/...
+`!XXX/XXX/XXX/XXX/YYY/A/ZZZ/ZZZ/...`
 * X - Movement motors
 * Y - Vertical motors
 * A - PID on/off 
