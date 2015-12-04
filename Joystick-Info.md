@@ -56,6 +56,12 @@ int[] getTranslation(int x, int y){
 }
 ```
 
+***
+### Another Explanation
+In this image the joystick (green line) is about 85% of the maximum possible (green square), so the thrust (red line) is about 85% of the maximum thrust (red circle). In reality, the joystick is actually at its max because of the diagram above.
+
+<img src="https://raw.githubusercontent.com/MaretEngineering/MROV/master/wikiimages/screenshots/joystickpartially.png" width="450">
+
 ## Solutions
 I have two ideas about how to solve this problem.
 
