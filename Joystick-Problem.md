@@ -74,4 +74,5 @@ Here is an example of the joystick being over radius 255 (look at the green line
 <img src="https://raw.githubusercontent.com/MaretEngineering/MROV/master/wikiimages/screenshots/joystickpartially.png" width="450">
 
 The other, more difficult solution is to set the max value to the edge of the black shape in this diagram. I'm not going to write too much about this because, at least for now, I'm going to use the other solution.
+
 <img src="https://raw.githubusercontent.com/MaretEngineering/MROV/master/wikiimages/diagrams/joystickdiagram.png">
