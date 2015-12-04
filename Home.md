@@ -9,5 +9,3 @@ This is where we will keep things that are not code, but are still related to th
 * [[Code Locations]]
 * [[Communication Specifications]]
 * [[Joystick Problem]]
-
-### [[Mechanics Hub]]
