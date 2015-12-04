@@ -11,7 +11,7 @@ In the first two images, the red line extends all the way to the max thrust circ
 ## Why
 <img src="https://raw.githubusercontent.com/MaretEngineering/MROV/master/wikiimages/diagrams/joystickdiagram.png">
 
-This is a diagram of what the joystick on the controller looks like. The circle (black with grey edges) is the area that the joystick can move in and is bounded by the joystick socket. The square (black with green corners) is the area that counts for joystick values. For the left edge x=-255, right edge x=+255, top y=+255, bottom y=-255. The grey area is just extra space that still returns 255. The main problem is that the green area is still counted even though the joystick can't reach it.
+This is a diagram of what the joystick looks like. The circle (black with grey edges) is the area that the joystick can move in and is bounded by the joystick socket. The square (black with green corners) is the area that counts for joystick values. For the left edge x=-255, right edge x=+255, top y=+255, bottom y=-255. The grey area is just extra space that still returns 255. The main problem is that the green area is still counted even though the joystick can't reach it.
 
 This manifests itself in the code because this function assumes that the maximum possible value for the joystick is 255 IN EVERY DIRECTION, even the ones where it can't reach 255.
 ```Java
