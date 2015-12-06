@@ -3,12 +3,7 @@ This is where we will keep things that are not code, but are still related to th
 
 ***
 
-### Notes
-* [[Meeting Notes]]
-* [[Coding Conventions]]
-* [[Code Locations]]
-* [[Communication Specifications]]
-* [[Problems]]
+### [[Programming Hub]]
 
 ***
 
