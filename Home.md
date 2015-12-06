@@ -8,8 +8,7 @@ This is where we will keep things that are not code, but are still related to th
 * [[Coding Conventions]]
 * [[Code Locations]]
 * [[Communication Specifications]]
-* [[Joystick Problem]]
-* [[Debounce Problem]]
+* [[Problem]]
 
 ***
 
