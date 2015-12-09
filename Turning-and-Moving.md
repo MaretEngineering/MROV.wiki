@@ -1,0 +1,1 @@
+There will be two options for the program, one when it is moving (thrust != 0) and when it is not moving. 
